@@ -5,7 +5,7 @@ All my tasks are currently delivered to the marketplace using the Package and Pu
 Go to the Build tab of your Project and add a new Build Definition. (You cannot use a XAML Build). I use the Empty template to start from. Set the following settings to get started:
 
  * **Variables** - Create a new variable called `CreateExtension.OutputPath` to capture the generated extension. You do not need to enter a value.
- * **General** - Set the build number format to `1.0.$(BuildId)` if you want to setup automated versioning.
+ * **General** - Set the build number format to `1.0.$(Build.BuildId)` if you want to setup automated versioning.
 
 ## 2. Add the task to your workflow
 
